@@ -14,7 +14,12 @@ forward pass is:
 y = softmax(b + Wx + U . tanh(Hx + d))
 ```
 
-Uses gradient descent for updating b, W, U, H and d. The loss function used
-is negative log likelihood.The current implementation generates names using
+Uses gradient descent for updating b, W, U, H and d:
+
+&theta; = &theta; - &alpha; . &part;L/ &part;&Theta; where &theta; = (W, U, H, b, d) and
+
+L is the average negative log likelihood
+
+The current implementation generates names using
 the names.txt dataset. I am now exploring learning rates and better training
 constraints.
