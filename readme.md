@@ -7,7 +7,7 @@ supports a bigram model, a single layer neural network and an MLP.
 Written using Pytorch.
 
 The MLP implementation is a recreation of the model proposed by a paper
-named "A Neural Probabilistic Language Model". Primary equation used for
+named [A Neural Probabilistic Language Model](https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf). Primary equation used for
 forward pass is:
 
 ```
